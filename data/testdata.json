@@ -1,0 +1,13 @@
+{
+    "username": "admin@email.com",
+    "password": "admin@123",
+    "name": "Ramya",
+    "intrest": ["Cricket", "Football", "Hockey"],
+    "gender": "Female",
+    "address": {
+        "street": "123 Main St",
+        "city": "Anytown",
+        "state": "CA",
+        "zip": "12345"
+    }
+}
